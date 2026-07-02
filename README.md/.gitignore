@@ -1,22 +1,53 @@
-# 📚 Library Management System (Java)
+# 📚 Library Management System
 
-## 📌 Project Description
-This is a console-based Library Management System built using Java. It allows management of books and students, along with issuing and returning books.
+A console-based Library Management System built using **Java, JDBC, and MySQL**.  
+It allows management of books, students, and issue/return operations with persistent database storage.
+
+---
 
 ## 🚀 Features
-- Add Book
-- View Books
-- Search Book
-- Update Book
-- Delete Book
-- Add Student
-- Issue Book
-- Return Book
 
-## 🛠️ Tech Used
-- Java
-- OOP
-- ArrayList
+- Add, update, delete, and view books
+- Add, update, delete, and view students
+- Issue books to students
+- Return books and update availability
+- Track issued books with issue and return dates
+- MySQL database integration using JDBC
 
-## 👨‍💻 Author
-Faiz Ahmad
+---
+
+## 🛠️ Tech Stack
+
+- Java (OOP Concepts)
+- JDBC (Database Connectivity)
+- MySQL (Database)
+- Command Line Interface (CLI)
+
+---
+
+## 🗄️ Database Structure
+
+### Tables Used:
+- books (id, title, author, quantity)
+- students (id, name, phone)
+- issued_books (id, book_id, student_id, issue_date, return_date)
+
+---
+
+## 📂 Project Structure
+
+---
+
+## ⚙️ How to Run
+
+### 1. Clone Repository
+```bash
+git clone https://github.com/sfaizhub/LibraryManagementSystem.git
+
+CREATE DATABASE library_db;
+USE library_db;
+
+vs code compile run project: cd src
+javac -cp .:../lib/mysql-connector-j-9.7.0.jar *.java
+java -cp .:../lib/mysql-connector-j-9.7.0.jar Main
+
