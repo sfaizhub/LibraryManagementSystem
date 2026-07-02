@@ -1,0 +1,22 @@
+# 📚 Library Management System (Java)
+
+## 📌 Project Description
+This is a console-based Library Management System built using Java. It allows management of books and students, along with issuing and returning books.
+
+## 🚀 Features
+- Add Book
+- View Books
+- Search Book
+- Update Book
+- Delete Book
+- Add Student
+- Issue Book
+- Return Book
+
+## 🛠️ Tech Used
+- Java
+- OOP
+- ArrayList
+
+## 👨‍💻 Author
+Faiz Ahmad
