@@ -37,6 +37,20 @@ It allows management of books, students, and issue/return operations with persis
 ## 📂 Project Structure
 
 ---
+LibraryManagementSystem/
+│
+├── src/
+│ ├── Main.java
+│ ├── Book.java
+│ ├── Student.java
+│ ├── Library.java
+│ ├── Issue.java
+│ ├── DBConnection.java
+│
+├── lib/
+│ └── mysql-connector-j.jar
+│
+└── README.md
 
 ## ⚙️ How to Run
 
